@@ -12,7 +12,7 @@ brew install --cask infinitypes
 
 O `brew trust` é pedido pelo Homebrew para qualquer tap que não seja oficial. Requer macOS 26 num Mac com chip Apple.
 
-O app ainda não é notarizado pela Apple, então o macOS bloqueia a primeira abertura de cada versão. Vá em **Ajustes → Privacidade e Segurança** e clique em **Abrir Mesmo Assim**. Na primeira vez, permita também o **Microfone** e a **Acessibilidade** e cole a sua chave da API da Anthropic nas Preferências.
+Desde a versão 0.1.2, o app é notarizado pela Apple: na primeira abertura, basta clicar em **Abrir**. Na primeira vez, permita o **Microfone** e a **Acessibilidade** e cole a sua chave da API da Anthropic nas Preferências. Quem atualiza da 0.1.1 ou anterior precisa permitir os dois mais uma vez, porque a assinatura do app mudou.
 
 ## Atualizar
 
