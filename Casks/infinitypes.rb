@@ -1,6 +1,6 @@
 cask "infinitypes" do
-  version "0.1.1"
-  sha256 "e9adf9dd6eb75079eab4d2c9b9b531e9b3a3eb3643c79d285ad87d82cec4c5c8"
+  version "0.1.2"
+  sha256 "0fe843936233273538b8672c123c07253b9ff0334402c17f4035079bf49d28e3"
 
   url "https://github.com/HelioVieiraSilvaJr/InfiniTypes/releases/download/v#{version}/InfiniTypes-macos-#{version}.dmg"
   name "InfiniTypes"
